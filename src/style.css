@@ -5,3 +5,17 @@
 @media(max-width:900px){.section{padding:80px 6vw}.header{height:80px}.desktop-nav{gap:20px}.hero-content{padding-top:180px}.hero{min-height:730px}.essence{gap:9%}.essence-image{height:470px}.image-stamp{width:80px;height:80px;right:-22px}.services{gap:6%}.service h3{font-size:27px}.gallery-grid{gap:16px}.gallery-grid img{height:300px}.gallery-grid figure:nth-child(2) img{height:360px}footer p{display:none}}
 @media(max-width:600px){h2{letter-spacing:-1px}.header{padding:0 6vw;background:linear-gradient(#10170e66,transparent)}.header .brand{font-size:28px}.desktop-nav,.header-book{display:none}.menu-toggle{display:block}.hero{height:100svh;min-height:690px;max-height:950px}.hero-media img{object-position:65% center}.hero-shade{background:linear-gradient(90deg,#121a12c4,#121a1240),linear-gradient(0deg,#11190ee6,transparent 80%)}.hero-content{padding:190px 7vw 120px}.hero h1{font-size:61px;letter-spacing:-2px}.hero-content>.eyebrow{font-size:7px;letter-spacing:2px}.hero-content>p{font-size:11px}.hero-bottom{left:7vw;right:7vw;font-size:7px}.hero-bottom>span{display:none}.hero-number{display:none}.btn{font-size:10px;padding:19px 23px}.ticker{padding:16px 0;font-size:7px}.ticker b{margin:0 20px}.section{padding:70px 7vw}.essence,.services,.contact{grid-template-columns:1fr;gap:45px}.essence-image{height:410px;margin-right:16px}.image-stamp{right:-18px;top:25px}.essence-copy p{max-width:100%;font-size:12px}.services-heading>img{display:none}.services-heading>p br{display:none}.service h3{font-size:29px}.service>button{padding:25px 0}.service-description{padding-left:32px}.gallery-heading{display:block;margin-bottom:35px}.gallery-heading>p{margin-top:24px}.gallery-grid{grid-template-columns:1fr 1fr;gap:15px}.gallery-grid figure:nth-child(2){margin-top:35px}.gallery-grid figure:nth-child(3){grid-column:1 / -1;margin-top:15px}.gallery-grid img{height:250px}.gallery-grid figure:nth-child(2) img{height:250px}.gallery-grid figure:nth-child(3) img{height:320px;object-position:center 30%}.gallery-grid figcaption{font-size:6px;letter-spacing:1px;line-height:1.8;margin-top:12px}.manifesto{padding:80px 7vw}.manifesto h2{font-size:43px}.manifesto .eyebrow{font-size:7px;letter-spacing:2px}.contact-info{gap:20px}.contact{gap:30px}footer{flex-wrap:wrap;padding:35px 7vw 95px;gap:28px}footer>span{max-width:145px;line-height:1.7}footer>a:last-child{width:100%}.floating-contact{width:48px;height:48px;right:18px;bottom:18px}.modal{padding:38px 25px}.modal h2{font-size:45px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.intro{display:none}}
+
+/* Retrato de grupo: preserve os três rostos em telas estreitas. */
+.hero { background: #171b15; }
+.hero-media { inset: 0 0 0 auto; width: 66%; }
+.hero-media img { object-fit: contain; object-position: right center; animation: none; filter: none; }
+.hero-shade { background: linear-gradient(90deg,#171b15 24%,transparent 52%),linear-gradient(0deg,#171b15 1%,transparent 20%); }
+@media (max-width: 900px) {
+  .hero { height: auto; max-height: none; min-height: 0; padding-top: 80px; }
+  .hero-media { position: relative; inset: auto; width: 100%; aspect-ratio: 3/2; }
+  .hero-media img { object-position: center; }
+  .hero-shade { display: none; }
+  .hero-content { padding: 26px 7vw 80px; }
+  .hero-number { display: none; }
+}
